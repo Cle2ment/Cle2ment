@@ -162,7 +162,7 @@
     <g class="stagger" style="animation-delay: 1050ms">
       <circle cx="5" cy="6" r="5" fill="#3D6117" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TeX 11.13%
+        TeX 11.14%
       </text>
     </g>
   </g>
@@ -217,8 +217,8 @@
        <g class="stagger" style="animation-delay: 1000ms">
         <path
           data-testid="lang-donut"
-          size="11.13"
-          d="M 116.63106195226867 60.00001118555129 A 56.66666666666667 56.66666666666667 0 0 0 80.1633016458276 73.32366892462656"
+          size="11.14"
+          d="M 116.66666666666666 60 A 56.66666666666667 56.66666666666667 0 0 0 80.1633016458276 73.32366892462656"
           stroke="#3D6117"
           fill="none"
           stroke-width="12">
