@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Cl&#233;ment CHEN&#39;s GitHub Stats, Rank: B+</title>
-        <desc id="descId">Total Commits  : 2023, Total PRs: 65, Merged PRs Percentage: 95.38, Total Issues: 32, Contributed to (last year): 8</desc>
+        <desc id="descId">Total Commits  : 2024, Total PRs: 65, Merged PRs Percentage: 95.38, Total Issues: 32, Contributed to (last year): 8</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 108.67146513283866;
+        stroke-dashoffset: 108.66432379000312;
       }
     }
   
