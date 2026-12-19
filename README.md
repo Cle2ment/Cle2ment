@@ -75,6 +75,7 @@ fn main() {
     <img alt="c" height=32 src="https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoSize=auto&logoColor=white" />
     <img alt="cpp" height=32 src="https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoSize=auto&logoColor=white" />
     <img alt="rust" height=32 src="https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoSize=auto&logoColor=white" />
+    <img alt="lean" height=32 src="https://img.shields.io/badge/Lean-3B5B92?style=flat" />
 </div>
 <div style="display: flex; justify-content: left; gap: 8px;">
     <img alt="python" height=32 src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoSize=auto&logoColor=white" />
