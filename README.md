@@ -57,7 +57,7 @@ fn main() {
 
 ## About ME
 
-- 🏫 University Undergraduate in _Machanical Engineering_
+- 🏫 University Undergraduate in _Mechanical Engineering_
 - 🐕‍🦺 Outstanding Individual in Youth Volunteer Service
 - 🔬 Junior Researcher in _Machanical Engineering_ & _Intelligent Manufacturing Engineering_
 - 💻 Open Source Developer & Maintainer
@@ -75,12 +75,11 @@ fn main() {
     <img alt="c" height=32 src="https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoSize=auto&logoColor=white" />
     <img alt="cpp" height=32 src="https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoSize=auto&logoColor=white" />
     <img alt="rust" height=32 src="https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoSize=auto&logoColor=white" />
-    <img alt="lean" height=32 src="https://img.shields.io/badge/Lean-3B5B92?style=flat" />
 </div>
 <div style="display: flex; justify-content: left; gap: 8px;">
     <img alt="python" height=32 src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoSize=auto&logoColor=white" />
-    <img alt="typescript" height=32 src="https://img.shields.io/badge/Typescript-3178C6?style=flat&logo=typescript&logoSize=auto&logoColor=white" />
-    <img alt="javascript" height=32 src="https://img.shields.io/badge/Javascript-F7DF1E?style=flat&logo=javascript&logoSize=auto&logoColor=white" />
+    <img alt="typescript" height=32 src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoSize=auto&logoColor=white" />
+    <img alt="javascript" height=32 src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoSize=auto&logoColor=white" />
     <img alt="lua" height=32 src="https://img.shields.io/badge/Lua-000080?style=flat&logo=lua&logoSize=auto&logoColor=white" />
 </div>
 <div style="display: flex; justify-content: left; gap: 8px;">
@@ -88,20 +87,24 @@ fn main() {
     <img alt="vulkan" height=32 src="https://img.shields.io/badge/Vulkan-A41E22?style=flat&logo=vulkan&logoSize=auto&logoColor=white" />
     <img alt="ispc" height=32 src="https://img.shields.io/badge/ISPC-0071C5?style=flat&logo=intel&logoSize=auto&logoColor=white" />
 </div>
+<div style="display: flex; justify-content: left; gap: 8px;">
+    <img alt="threejs" height=32 src="https://img.shields.io/badge/Three.js-000000?style=flat&logo=Three.js&logoSize=auto&logoColor=white" />
+</div>
 
 ### 🔬 Research
 
 <div style="display: flex; justify-content: left; gap: 8px;">
     <img alt="latex" height=32 src="https://img.shields.io/badge/LaTeX-008080?style=flat&logo=latex&logoSize=auto&logoColor=white" />
-    <img alt="typst" height=32 src="https://img.shields.io/badge/typst-239DAD?style=flat&logo=typst&logoSize=auto&logoColor=white" />
+    <img alt="typst" height=32 src="https://img.shields.io/badge/Typst-239DAD?style=flat&logo=typst&logoSize=auto&logoColor=white" />
 </div>
 <div style="display: flex; justify-content: left; gap: 8px;">
     <img alt="cad" height=32 src="https://img.shields.io/badge/CAD-E51050?style=flat&logo=autocad&logoSize=auto&logoColor=white" />
     <img alt="eda" height=32 src="https://img.shields.io/badge/EDA-1765F6?style=flat&logo=easyeda&logoSize=auto&logoColor=white" />
-    <img alt="3dprint" height=32 src="https://img.shields.io/badge/3D_Print-00AE42?style=flat&logo=bambulab&logoSize=auto&logoColor=white" />
+    <img alt="3dprint" height=32 src="https://img.shields.io/badge/3D_Printing-00AE42?style=flat&logo=bambulab&logoSize=auto&logoColor=white" />
 </div>
 <div style="display: flex; justify-content: left; gap: 8px;">
-    <img alt="conda" height=32 src="https://img.shields.io/badge/Conda-44A833?style=flat&logo=anaconda&logoSize=auto&logoColor=white" />
+    <img alt="pytorch" height=32 src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=numpy&logoSize=auto&logoColor=white" />
+    <img alt="scipy" height=32 src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat&logo=numpy&logoSize=auto&logoColor=white" />
     <img alt="numpy" height=32 src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoSize=auto&logoColor=white" />
 </div>
 <div style="display: flex; justify-content: left; gap: 8px;">
