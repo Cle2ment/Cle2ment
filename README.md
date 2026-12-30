@@ -75,6 +75,7 @@ fn main() {
     <img alt="c" height=32 src="https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoSize=auto&logoColor=white" />
     <img alt="cpp" height=32 src="https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoSize=auto&logoColor=white" />
     <img alt="rust" height=32 src="https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoSize=auto&logoColor=white" />
+    <img alt="zig" height=32 src="https://img.shields.io/badge/Zig-F7A41D?style=flat&logo=zig&logoSize=auto&logoColor=white" />
 </div>
 <div style="display: flex; justify-content: left; gap: 8px;">
     <img alt="python" height=32 src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoSize=auto&logoColor=white" />
@@ -88,7 +89,7 @@ fn main() {
     <img alt="ispc" height=32 src="https://img.shields.io/badge/ISPC-0071C5?style=flat&logo=intel&logoSize=auto&logoColor=white" />
 </div>
 <div style="display: flex; justify-content: left; gap: 8px;">
-    <img alt="threejs" height=32 src="https://img.shields.io/badge/Three.js-000000?style=flat&logo=Three.js&logoSize=auto&logoColor=white" />
+    <img alt="threejs" height=32 src="https://img.shields.io/badge/Three.js-000000?style=flat&logo=threedotjs&logoSize=auto&logoColor=white" />
 </div>
 
 ### 🔬 Research
